@@ -1,27 +1,214 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Muhammed Can Özdemir portfolio"><title>Muhammed Can Özdemir</title>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muhammed Can Özdemir</title>
+<meta name="description" content="Computer Engineering student at METU and part-time Engineer Candidate at ASELSAN. Backend features, CI pipelines, automated code review, and ZenID.">
+<meta property="og:title" content="Muhammed Can Özdemir">
+<meta property="og:description" content="Backend features, CI pipelines, automated code review, and ZenID, a browser-only résumé and portfolio builder.">
+<meta property="og:image" content="https://mmmuhammedcan.github.io/portfolio/assets/profile.webp">
+<meta property="og:url" content="https://mmmuhammedcan.github.io/portfolio/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%23172019'/><text x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='17' fill='%23fff'>C</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&family=Spectral:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--accent:#2563eb;--bg:#fafaf9;--surface:#fff;--text:#1c1917;--muted:#57534e;--border:#e7e5e4}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}.container{width:min(1120px,calc(100% - 40px));margin:auto}.site-header{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--border);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(18px)}.header-inner{display:flex;align-items:center;justify-content:space-between;min-height:68px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700}.avatar,.portrait-placeholder{display:grid;place-items:center;background:linear-gradient(145deg,var(--accent),#292524);color:#fff;font-weight:800}.avatar{width:38px;height:38px;border-radius:12px}.nav{display:flex;gap:24px}.nav a{text-decoration:none;color:var(--muted);font-size:13px}.hero{position:relative;overflow:hidden;padding:100px 0}.hero:before{content:"";position:absolute;width:420px;height:420px;right:-130px;top:-190px;border-radius:50%;background:var(--accent);opacity:.16;filter:blur(70px)}.hero-grid{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:70px;align-items:center}.pill,.tag{display:inline-flex;border:1px solid var(--border);background:var(--surface);border-radius:999px}.pill{padding:6px 12px;font-size:12px}.hero h1{font-size:clamp(48px,8vw,78px);line-height:.98;letter-spacing:-.055em;margin:18px 0}.title,.accent-text{color:var(--accent);font-weight:650}.title{font-size:22px}.hero-copy{max-width:680px;color:var(--muted);font-size:16px}.actions,.links,.tags{display:flex;flex-wrap:wrap;gap:10px}.actions{margin-top:28px}.button,.links a{border:1px solid var(--border);border-radius:12px;padding:10px 14px;text-decoration:none;font-weight:650;font-size:13px}.button.primary{background:var(--accent);border-color:var(--accent);color:#fff}.portrait{aspect-ratio:1;border:1px solid var(--border);padding:18px;border-radius:40px;background:var(--surface);box-shadow:0 24px 80px rgba(0,0,0,.2)}.portrait img,.portrait-placeholder{width:100%;height:100%;border-radius:30px;object-fit:cover}.portrait-placeholder{font-size:72px}section{border-top:1px solid var(--border);padding:84px 0}.section-heading{max-width:690px;margin-bottom:34px}.section-heading span{color:var(--accent);font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.2em}.section-heading h2{font-size:clamp(32px,5vw,45px);line-height:1.1;letter-spacing:-.035em;margin:8px 0}.section-heading p,.muted{color:var(--muted)}.lead{font-size:19px;max-width:880px}.skills-block{margin-top:42px}.tag,.tags span{padding:8px 13px;border:1px solid var(--border);border-radius:12px;background:var(--surface);font-size:13px}.stack,.project-grid,.certificate-grid,.contact-grid{display:grid;gap:16px}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.certificate-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{border:1px solid var(--border);border-radius:22px;background:var(--surface);overflow:hidden}.experience-card{display:grid;grid-template-columns:.35fr .65fr;gap:28px;padding:24px}.card h3{margin:0 0 8px;font-size:19px}.card small{color:var(--muted)}.card-body,.certificate-card{padding:24px}.project-card>img{width:100%;aspect-ratio:16/9;object-fit:cover}.project-card h3{margin-top:26px}.prose p{margin:8px 0}.links{margin-top:20px}.links a,.certificate-card>a{color:var(--accent)}details{margin-top:20px;border-top:1px solid var(--border);padding-top:16px}summary{cursor:pointer;font-weight:700}.case-study{padding-top:14px}.gallery{display:grid;gap:12px;margin-top:18px}.gallery img,.certificate-card img{display:block;width:100%;border-radius:12px}.gallery figure{margin:0}.gallery figcaption{color:var(--muted);font-size:12px}.certificate-card{display:flex;flex-direction:column}.certificate-card .prose{flex:1}.contact-card{display:flex;flex-direction:column;padding:22px;text-decoration:none}.contact-card strong{overflow-wrap:anywhere}.footer{border-top:1px solid var(--border);padding:30px 0;color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:16px}
-@media(max-width:760px){.nav{display:none}.hero{padding:68px 0}.hero-grid{grid-template-columns:1fr;gap:44px}.portrait{max-width:340px}.project-grid,.certificate-grid,.contact-grid,.experience-card{grid-template-columns:1fr}section{padding:64px 0}}
-</style></head>
-<body><header class="site-header"><div class="container header-inner"><a class="brand" href="#home"><span class="avatar">MC</span>Muhammed Can Özdemir</a><nav class="nav" aria-label="Portfolio sections"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certificates</a><a href="#contact">Contact</a></nav></div></header>
-<main id="home"><div class="hero"><div class="container hero-grid"><div><span class="pill">Open to data and machine-learning opportunities</span><h1>Muhammed Can Özdemir</h1><p class="title">Data Aspirant</p><div class="hero-copy"><p>Hello! I’m Muhammed Can, a Computer Engineering student skilled in Machine Learning, Python, and SQL. I enjoy transforming data into clear insights and building systems that solve real-world problems.</p></div><div class="actions"><a class="button primary" href="resume.pdf" download>Download résumé</a><a class="button" href="https://youtube.com/embed/Wobj8g-CFeg?feature=share" target="_blank" rel="noreferrer">Watch introduction ↗</a><a class="button" href="#contact">Contact me</a><span class="button">Ankara, Turkey</span></div></div><div class="portrait"><img src="assets/profile.webp" alt="Muhammed Can Özdemir"></div></div></div><section id="about">
-    <div class="container">
-      <div class="section-heading"><span>Profile</span><h2>About me</h2></div><div class="prose lead"><p>Hello! I’m Muhammed Can, a Computer Engineering student skilled in Machine Learning, Python, and SQL. I enjoy transforming data into clear insights and building systems that solve real-world problems.</p></div>
-      <div class="skills-block"><div class="section-heading"><span>Capabilities</span><h2>Key skills</h2></div><div class="tags"><span>C</span><span>C++</span><span>Go (learning)</span><span>Python</span><span>SQL</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>XGBoost</span><span>MATLAB</span><span>Docker</span><span>Git</span><span>Apache Airflow</span><span>AWS</span><span>Turkish (native)</span><span>English (fluent)</span><span>German (basic)</span></div></div>
-    </div>
-  </section><section id="experience"><div class="container">
-    <div class="section-heading"><span>Journey</span><h2>Experience</h2><p>Roles, responsibilities, and the work that shaped my practice.</p></div>
-    <div class="stack"><article class="card experience-card"><div><h3>Software Engineering Intern</h3><p class="muted">AVE Bilişim — Ankara</p><small>2024-08 — 2024-09</small></div><div class="prose"><p>Developed a Python–Superset automation system that reduced formatting errors to 0%, standardizing official reports across departments.</p><p>Reduced manual reporting work by 90% through Airflow DAGs and a Dockerized Superset integration.</p><p class="accent-text">Apache Superset, Apache Airflow, Docker, Python</p></div></article><article class="card experience-card"><div><h3>Data Analysis Intern</h3><p class="muted">T.C. Ministry of Commerce — Ankara</p><small>2024-07 — 2024-07</small></div><div class="prose"><p>Analyzed 500+ inspection records in the Electronic Systems &amp; Data Analysis unit to support product-safety compliance.</p><p>Automated TAREKS reporting workflows, reducing data-preparation time by 30% while improving report accuracy.</p><p class="accent-text">Python, SQL, TAREKS</p></div></article></div>
-  </div></section><section id="projects"><div class="container">
-    <div class="section-heading"><span>Selected work</span><h2>Projects</h2><p>Case studies, implementation details, and project links.</p></div>
-    <div class="project-grid"><article class="card project-card"><img src="projects/project-credit-1.webp" alt="Credit Risk Modelling preview"><div class="card-body"><small>01 · Machine Learning</small><h3>Credit Risk Modelling</h3><div class="prose"><p>Built a Streamlit application that predicts loan-default probability and turns model output into an understandable credit score and risk rating.</p></div><p class="accent-text">Python / Scikit-learn / Streamlit</p><div class="links"><a href="https://github.com/mmmuhammedcan/ml-project-credit-risk-modelling" target="_blank" rel="noreferrer">GitHub ↗</a></div><details><summary>View case study</summary><div class="case-study"><p>This end-to-end machine-learning project assesses loan risk and predicts default probability. I used Python, Scikit-learn, and Pandas to train a model on historical loan data and built preprocessing for feature scaling, encoding, and probability-to-score conversion. The application returns default probability, a credit score, and a Poor-to-Excellent risk rating. A Streamlit interface lets users enter financial details and receive an immediate prediction, demonstrating how machine learning can support practical credit-analysis decisions.</p><div class="gallery"><figure><img src="projects/project-credit-2.png" alt="Credit Risk Modelling screenshot 2"><figcaption>Portfolio project overview demonstrating how the completed credit-risk case study is presented to visitors.</figcaption></figure></div></div></details></div></article><article class="card project-card"><img src="projects/project-healthcare-1.webp" alt="Healthcare Premium Application preview"><div class="card-body"><small>02 · Machine Learning</small><h3>Healthcare Premium Application</h3><div class="prose"><p>Developed an interactive healthcare-premium estimator that converts user health and demographic inputs into an immediate insurance-cost prediction.</p></div><p class="accent-text">Python / Scikit-learn / Streamlit</p><div class="links"><a href="https://github.com/mmmuhammedcan/ml-project-healthcare-premium-prediction" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://ml-project-healthcare-premium-prediction-iwn8eit7kp4brxl3j8gdf.streamlit.app/" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://ml-project-healthcare-premium-prediction-iwn8eit7kp4brxl3j8gdf.streamlit.app/" target="_blank" rel="noreferrer">Streamlit ↗</a></div><details><summary>View case study</summary><div class="case-study"><p>This project packages a trained regression workflow inside a Streamlit application for estimating healthcare insurance premiums. It combines input validation, preprocessing, model inference, and a simple user experience so visitors can experiment with realistic scenarios. The deployed demo shows how a machine-learning model can move beyond a notebook and become an accessible decision-support product.</p><div class="gallery"><figure><img src="projects/project-healthcare-2.png" alt="Healthcare Premium Application screenshot 2"><figcaption>Portfolio overview showing the healthcare-premium project card alongside other selected work.</figcaption></figure><figure><img src="projects/project-healthcare-3.png" alt="Healthcare Premium Application screenshot 3"><figcaption>Detailed project presentation with supporting context, source links, and visual evidence.</figcaption></figure></div></div></details></div></article><article class="card project-card"><img src="projects/project-damage-1.webp" alt="Vehicle Damage Detection preview"><div class="card-body"><small>03 · Deep Learning</small><h3>Vehicle Damage Detection</h3><div class="prose"><p>Created a real-time vehicle-damage classifier using a fine-tuned ResNet-50 model and a Streamlit interface for image uploads.</p></div><p class="accent-text">Python / PyTorch / TorchVision / Streamlit</p><div class="links"><a href="https://github.com/mmmuhammedcan/dl-project-car-damage-detection" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://dl-project-car-damage-detection-gt7hh26vbdadrldftpd7p7.streamlit.app/" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://dl-project-car-damage-detection-gt7hh26vbdadrldftpd7p7.streamlit.app/" target="_blank" rel="noreferrer">Streamlit ↗</a></div><details><summary>View case study</summary><div class="case-study"><p>This computer-vision project fine-tunes ResNet-50 to classify visible vehicle damage into six categories. The workflow covers image preprocessing, model inference, and presenting the predicted class through a Streamlit interface. Users can upload a vehicle photograph and receive an immediate result, turning the trained model into a practical demonstration for automotive-insurance and repair workflows.</p><div class="gallery"><figure><img src="projects/project-damage-2.png" alt="Vehicle Damage Detection screenshot 2"><figcaption>Case-study view combining the project explanation, external actions, and an application screenshot.</figcaption></figure><figure><img src="projects/project-damage-3.png" alt="Vehicle Damage Detection screenshot 3"><figcaption>Introduction-video presentation demonstrating how richer media can be opened without crowding the portfolio page.</figcaption></figure></div></div></details></div></article></div>
-  </div></section><section id="certifications"><div class="container">
-    <div class="section-heading"><span>Learning</span><h2>Certificates &amp; awards</h2><p>Credentials with context and direct verification.</p></div>
-    <div class="certificate-grid"><article class="card certificate-card"><img src="certificates/cert-sql.png" alt="SQL Beginner to Advanced for Data Professionals certificate"><h3>SQL Beginner to Advanced for Data Professionals</h3><p class="muted">Codebasics · Feb 2025</p><small>Credential: CB-50-390011</small><div class="prose"><p>Advanced querying, data analysis, and practical SQL workflows.</p></div><a href="https://codebasics.io/certificate/CB-50-390011" target="_blank" rel="noreferrer">Verify credential ↗</a></article><article class="card certificate-card"><img src="certificates/cert-python.png" alt="Python: Beginner to Advanced for Data Professionals certificate"><h3>Python: Beginner to Advanced for Data Professionals</h3><p class="muted">Codebasics · Jul 2025</p><small>Credential: CB-48-390011</small><div class="prose"><p>Python fundamentals, analysis workflows, and applied programming projects.</p></div><a href="https://codebasics.io/certificate/CB-48-390011" target="_blank" rel="noreferrer">Verify credential ↗</a></article><article class="card certificate-card"><img src="certificates/cert-data-science.png" alt="SQL for Data Science certificate"><h3>SQL for Data Science</h3><p class="muted">Codebasics · Jul 2025</p><small>Credential: CB-82-390011</small><div class="prose"><p>SQL analysis techniques for practical data-science use cases.</p></div><a href="https://codebasics.io/certificate/CB-82-390011" target="_blank" rel="noreferrer">Verify credential ↗</a></article><article class="card certificate-card"><img src="certificates/cert-math.png" alt="Math and Statistics for AI and Data Science certificate"><h3>Math and Statistics for AI and Data Science</h3><p class="muted">Codebasics · Jul 2025</p><small>Credential: CB-63-390011</small><div class="prose"><p>Probability, statistics, and mathematical foundations for machine learning.</p></div><a href="https://codebasics.io/certificate/CB-63-390011" target="_blank" rel="noreferrer">Verify credential ↗</a></article><article class="card certificate-card"><img src="certificates/cert-ml.png" alt="Master Machine Learning for Data Science &amp; AI certificate"><h3>Master Machine Learning for Data Science &amp; AI</h3><p class="muted">Codebasics · Aug 2025</p><small>Credential: CB-69-390011</small><div class="prose"><p>End-to-end machine-learning workflows with practical projects and evaluation.</p></div><a href="https://codebasics.io/certificate/CB-69-390011" target="_blank" rel="noreferrer">Verify credential ↗</a></article><article class="card certificate-card"><img src="certificates/cert-dl.png" alt="Deep Learning: Beginner to Advanced certificate"><h3>Deep Learning: Beginner to Advanced</h3><p class="muted">Codebasics · Sep 2025</p><small>Credential: CB-85-390011</small><div class="prose"><p>Neural networks, CNNs, RNNs, and transformer foundations with applied projects.</p></div><a href="https://codebasics.io/certificate/CB-85-390011" target="_blank" rel="noreferrer">Verify credential ↗</a></article><article class="card certificate-card"><img src="certificates/cert-aws.webp" alt="AWS Certified Cloud Practitioner certificate"><h3>AWS Certified Cloud Practitioner</h3><p class="muted">Amazon Web Services · Mar 2026</p><div class="prose"><p>Foundational AWS cloud concepts, services, security, architecture, and billing.</p></div></article></div>
-  </div></section><section id="contact"><div class="container">
-    <div class="section-heading"><span>Contact</span><h2>Let’s connect</h2><p>Feel free to get in touch. I’m open to discussing projects, creative ideas, internships, and opportunities to build useful systems with data.</p></div>
-    <div class="contact-grid"><a class="card contact-card" href="mailto:muhammedcan848483@gmail.com"><small>Email</small><strong>muhammedcan848483@gmail.com</strong></a><a class="card contact-card" href="https://www.linkedin.com/in/muhammed-can-%C3%B6zdemir-3257711b7/" target="_blank" rel="noreferrer"><small>LinkedIn</small><strong>https://www.linkedin.com/in/muhammed-can-%C3%B6zdemir-3257711b7/</strong></a><a class="card contact-card" href="https://github.com/mmmuhammedcan" target="_blank" rel="noreferrer"><small>GitHub</small><strong>https://github.com/mmmuhammedcan</strong></a></div>
-  </div></section></main>
-<footer class="footer"><div class="container footer-inner"><span>© 2026 Muhammed Can Özdemir</span><span>Built locally with ZenID</span></div></footer></body></html>
+:root{color-scheme:light;--leaf:#141c16;--moss:#28352b;--ink:#1a211c;--soft:#55605a;--line:#d9deda;--mist:#eff2ef;--navy:#2b4672;--fern:#658a70;--shirt:#c6d6e9;--serif:Spectral,Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Public Sans","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(32px,3.6vw,46px)}h3{font-size:clamp(26px,2.4vw,32px)}
+a{color:var(--navy);text-underline-offset:4px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--navy);outline-offset:4px;border-radius:2px}
+.dark{background:var(--leaf);color:#fff}.dark a{color:#fff}.dark :focus-visible{outline-color:var(--shirt)}
+.band{padding:clamp(64px,8vw,120px) max(5vw,20px)}.in{max-width:1200px;margin:auto}
+.skip{position:absolute;left:20px;top:-80px;z-index:3;background:#fff;color:var(--ink)!important;padding:12px 18px}.skip:focus{top:12px}
+
+.top{position:relative;padding:0 max(5vw,20px);overflow:hidden}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 30px;padding:18px 0;position:relative;z-index:2}
+nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:center}
+.who{padding:20px 0 56px;position:relative;z-index:1}
+h1{font-size:clamp(46px,6.3vw,88px);line-height:.98;letter-spacing:-.015em}
+.who p{max-width:33em;margin-top:26px;font-size:19px;color:#dfe5e0}
+.acts{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:34px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:var(--shirt);color:var(--leaf)!important;border-radius:3px;font-weight:600;text-decoration:none}.btn:hover{background:#fff}
+.acts a:not(.btn){padding:12px 0}
+.face{align-self:end;margin:-84px -5vw 0 -40px}
+.face img{width:100%;-webkit-mask:linear-gradient(90deg,#0000,#000 34%,#000 84%,#0000),linear-gradient(#0000,#000 18%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 34%,#000 84%,#0000),linear-gradient(#0000,#000 18%);mask-composite:intersect}
+.picks{position:relative;z-index:1;margin:0 calc(-1*max(5vw,20px));padding:0 max(5vw,20px);background:var(--moss)}
+.picks ul{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 36px}
+.picks a{text-wrap:balance;display:block;height:100%;padding:22px 0 26px;text-decoration:none;font-size:16px;line-height:1.45;color:#d5ddd7}
+.picks b{display:block;font:500 23px/1.25 var(--serif);color:#fff;margin-bottom:3px}.picks a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+
+.year{padding-block:clamp(48px,5vw,76px)}
+.cal{--n:10;margin-top:28px;display:grid;grid-template-columns:200px minmax(0,1fr)}
+.mon{grid-column:2;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));font-size:15px;color:var(--soft);padding-bottom:8px}
+.cal>a{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:center;text-decoration:none;color:var(--ink);min-height:48px;border-top:1px solid #cfd6d0}
+.cal>a>b{font:500 21px/1.2 var(--serif)}
+.cal>a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.lane{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));align-items:center;align-self:stretch;background:repeating-linear-gradient(90deg,#cfd6d0 0 1px,#0000 1px calc(100%/var(--n)))}
+.lane i{grid-column:var(--s)/span var(--w);grid-row:1;height:26px;background:var(--navy);margin-left:1px}
+.lane.p i{background:var(--fern)}.lane i.now{clip-path:polygon(0 0,calc(100% - 11px) 0,100% 50%,calc(100% - 11px) 100%,0 100%)}
+.lane span{grid-row:1;grid-column:var(--c)/span var(--cw);font-size:15px;line-height:1.25;color:var(--soft);background:var(--mist);margin:0 12px;padding:0 5px;justify-self:start}.lane .l{justify-self:end}
+.key{line-height:1.4;display:flex;flex-wrap:wrap;gap:4px 28px;font-size:15px;color:var(--soft);margin-top:22px}.key i{display:inline-block;width:22px;height:11px;background:var(--navy);margin-right:8px}.key .p i{background:var(--fern)}
+
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,5vw,72px);margin-top:52px}
+.fig{font:400 clamp(44px,5.2vw,72px)/1 var(--serif);letter-spacing:-.02em;white-space:nowrap}
+.fig small{font-size:.46em;letter-spacing:0;color:var(--soft)}
+.meter{height:6px;background:var(--line);margin:20px 0 18px}.meter i{display:block;height:100%;background:var(--navy)}
+.res b{display:block;margin-bottom:4px}.res p:not(.fig){color:var(--soft)}
+
+.mist{background:var(--mist)}
+.zen{margin-top:48px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:end}
+.zen img,.shot{border-radius:4px}
+.txt p{margin-top:14px}.tech{color:var(--soft);font-size:15px}
+.go{display:flex;flex-wrap:wrap;gap:0 26px;font-weight:600}.go a{padding:10px 0}
+.pipe{margin-top:clamp(64px,8vw,112px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(32px,5vw,84px)}
+.steps li{display:grid;grid-template-columns:18px minmax(0,112px) minmax(0,1fr);gap:0 18px;padding-bottom:26px;position:relative}
+.steps li::before{content:"";width:13px;height:13px;margin-top:8px;border:2px solid var(--navy);border-radius:50%;background:var(--mist);z-index:1}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:6px;top:14px;bottom:-8px;width:1px;background:var(--navy)}
+.steps li:last-child{padding:0}.steps li:last-child::before{background:var(--navy)}
+.steps b{font:500 21px/1.35 var(--serif)}
+.runs{margin-top:10px;border-top:1px solid #bcc5be}.runs li{padding:11px 0;border-bottom:1px solid #cfd6d0}
+.car{margin-top:clamp(64px,8vw,112px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,558px);gap:clamp(28px,5vw,84px);align-items:center}
+.shot{position:relative;overflow:hidden;aspect-ratio:558/503;width:100%;max-width:558px;justify-self:end}
+.shot img{position:absolute;max-width:none;width:266.49%;left:-154.12%;top:-65.61%}
+.more{margin-top:clamp(48px,6vw,80px);max-width:46em;color:var(--soft)}
+
+.jobs{margin-top:44px}
+.jobs li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,2.7fr);gap:6px 36px;padding:26px 0;border-top:1px solid var(--line)}
+.jobs span{color:var(--soft)}.jobs h3{font-size:25px}.jobs small{display:block;font:400 16px/1.5 "Public Sans","Segoe UI",sans-serif;color:var(--soft);margin-top:4px}
+.jobs p+p{margin-top:8px}
+.bio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(28px,5vw,84px)}
+.bio dl{display:grid;grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:18px 28px}.bio dt{font-weight:600}
+.end h2{max-width:15em}.end p{margin-top:24px}
+.mail{font:400 clamp(21px,3.4vw,42px)/1.3 var(--serif);overflow-wrap:anywhere}
+.end footer{display:flex;flex-wrap:wrap;gap:4px 30px;margin-top:44px}.end footer a{padding:10px 0}.end footer span{margin-left:auto;padding:10px 0;color:#c3ccc5}
+
+@media(max-width:860px){
+.hero,.zen,.pipe,.car,.bio{grid-template-columns:minmax(0,1fr)}
+.res{grid-template-columns:minmax(0,1fr);gap:44px}
+.face{order:-1;width:min(82vw,440px);margin:-66px max(-5vw,-20px) 0 auto}
+.face img{-webkit-mask:linear-gradient(90deg,#0000,#000 30%,#000 90%,#0000),linear-gradient(#0000,#000 16%,#000 62%,#0000 96%);mask:linear-gradient(90deg,#0000,#000 30%,#000 90%,#0000),linear-gradient(#0000,#000 16%,#000 62%,#0000 96%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.who{margin-top:-34px;padding:0 0 40px}.who p{font-size:18px;margin-top:20px}
+.picks ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.jobs li{grid-template-columns:minmax(0,1fr)}.shot{justify-self:start}
+}
+@media(max-width:640px){.cal{grid-template-columns:minmax(0,1fr)}.mon{grid-column:1;font-size:13px}.cal>a{padding:8px 0 12px;gap:6px}.lane{min-height:18px}.lane i{height:16px}.lane span{display:none}}
+@media(max-width:520px){nav{justify-content:space-between;gap:0 12px;font-size:16px}
+.steps li{grid-template-columns:18px minmax(0,1fr)}.steps li>:last-child{grid-column:2}
+.picks ul{grid-template-columns:minmax(0,1fr)}.picks a{padding:16px 0;border-bottom:1px solid #45544a}.picks li:last-child a{border:0}
+.bio dl{grid-template-columns:minmax(0,1fr);gap:4px}.bio dd{margin-bottom:16px}.end footer span{margin-left:0;width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="top dark">
+<div class="in">
+<nav aria-label="Main"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="hero">
+<div class="who">
+<h1>Muhammed Can Özdemir</h1>
+<p>I’m a fourth-year Computer Engineering student at METU and a <span style="white-space:nowrap">part-time</span> Engineer Candidate at ASELSAN. In 2026 I built code-review pipelines at Enocta and backend features for an AI interview-practice platform at OBSS. I also designed and built ZenID, a résumé and portfolio builder that runs entirely in the browser.</p>
+<div class="acts"><a class="btn" href="#work">See the projects</a><a href="resume.pdf">Résumé (PDF)</a><a href="https://github.com/mmmuhammedcan">GitHub</a></div>
+</div>
+<div class="face"><img src="assets/profile.webp" width="600" height="600" alt="Portrait of Muhammed Can Özdemir"></div>
+</div>
+</div>
+<div class="picks"><ul>
+<li><a href="#zenid"><b>ZenID</b>Résumés, portfolio sites and PDFs, made in the browser</a></li>
+<li><a href="#bengittim"><b>BenGittim</b>Travel app by a team of five, with an AI code reviewer</a></li>
+<li><a href="#exchange"><b>Simple Exchange</b>Order-matching API, crash-tested in CI</a></li>
+<li><a href="#damage"><b>Vehicle damage</b>Six-class photo classifier in PyTorch</a></li>
+</ul></div>
+</header>
+
+<main>
+<section class="band mist year" aria-labelledby="yt"><div class="in">
+<h2 id="yt">What I worked on in 2026</h2>
+<div class="cal">
+<div class="mon" aria-hidden="true"><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+<a href="#about" aria-label="AWS certificate, Certified Cloud Practitioner, March"><b>AWS certificate</b><div class="lane"><i style="--s:1;--w:1"></i><span style="--c:2;--cw:6">Certified Cloud Practitioner</span></div></a>
+<a href="#obss" aria-label="OBSS, July to August"><b>OBSS</b><div class="lane"><span class="l" style="--c:1;--cw:4">Backend for an AI interview platform</span><i style="--s:5;--w:2"></i></div></a>
+<a href="#zenid" aria-label="ZenID, July to now"><b>ZenID</b><div class="lane p"><span class="l" style="--c:1;--cw:4">Résumé and portfolio builder</span><i class="now" style="--s:5;--w:6"></i></div></a>
+<a href="#enocta" aria-label="Enocta, August to September"><b>Enocta</b><div class="lane"><span class="l" style="--c:1;--cw:5">Code-review and SonarQube pipelines</span><i style="--s:6;--w:2"></i></div></a>
+<a href="#assistant" aria-label="Personal Assistant API, August"><b>Personal Assistant</b><div class="lane p"><span class="l" style="--c:1;--cw:5">Supplement-tracking API</span><i style="--s:6;--w:1"></i></div></a>
+<a href="#exchange" aria-label="Simple Exchange, October to now"><b>Simple Exchange</b><div class="lane p"><span class="l" style="--c:1;--cw:7">Order-matching API, team of two</span><i class="now" style="--s:8;--w:3"></i></div></a>
+<a href="#bengittim" aria-label="BenGittim, October to now"><b>BenGittim</b><div class="lane p"><span class="l" style="--c:1;--cw:7">Graduation project, team of five</span><i class="now" style="--s:8;--w:3"></i></div></a>
+<a href="#aselsan" aria-label="ASELSAN, November to now"><b>ASELSAN</b><div class="lane"><span class="l" style="--c:1;--cw:8">Engineer Candidate, part-time</span><i class="now" style="--s:9;--w:2"></i></div></a>
+</div>
+<p class="key"><span><i></i>Jobs and certificate</span><span class="p"><i></i>Projects</span><span>A pointed end means it is still running. Dates are to the month.</span></p>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Three results from two internships</h2>
+<div class="res">
+<div><p class="fig"><small>about 1,300 to</small> 155</p><div class="meter"><i style="width:12%"></i></div><b>Findings in one code report, Enocta</b><p>I built a SonarQube pipeline that scans only the code a task touches. This is the change for one task.</p></div>
+<div><p class="fig"><small>roughly</small> 63%</p><div class="meter"><i style="width:63%"></i></div><b>Token use missing from the totals, OBSS</b><p>Gemini’s reasoning tokens were left out of the count, so real usage was undercounted by roughly 63%. I found the gap and fixed it.</p></div>
+<div><p class="fig"><small>60 s to</small> 25 s</p><div class="meter"><i style="width:41.7%"></i></div><b>Time limit for a report, OBSS</b><p>I measured live latency for report generation and used the measurements to justify the shorter timeout.</p></div>
+</div>
+</div></section>
+
+<section class="band mist" id="work"><div class="in">
+<h2>Projects</h2>
+<article class="zen" id="zenid">
+<a href="https://getzenid.com" aria-label="Open ZenID"><img src="projects/zenid.webp" width="1600" height="1000" alt="ZenID home screen with three tools: edit PDF, build résumé, build portfolio"></a>
+<div class="txt"><h3>ZenID</h3><p>Write your professional story once, then make a résumé, a portfolio site or a filled PDF from it. Everything stays in your browser: no account, no upload.</p><p>I designed and built it, in Turkish and English, with end-to-end, round-trip and accessibility tests.</p><p class="tech">React 19, Vite, IndexedDB, Playwright</p><p class="go"><a href="https://getzenid.com">Open getzenid.com</a><a href="https://github.com/mmmuhammedcan/zenid">Source code</a></p></div>
+</article>
+
+<article class="pipe" id="bengittim">
+<div class="txt"><h3>BenGittim and its code reviewer</h3><p>BenGittim is our graduation project, a travel app by a team of five. I proposed the product idea and work on posts, media upload, the feed and comments.</p><p>I also added an automatic AI review to the team’s GitLab pipeline. My extension that runs it on each member’s own GitLab Runner is in team review.</p><p class="tech">NestJS, PostgreSQL, GitLab CI</p></div>
+<ol class="steps" aria-label="How the review works">
+<li><b>Push</b><span>A teammate pushes to a merge request.</span></li>
+<li><b>Read</b><span>Agents read the change and write down problems. Tests and lint run beside them.</span></li>
+<li><b>Refute</b><span>Another agent checks every finding against the code and throws out the false ones.</span></li>
+<li><b>Clean up</b><span>Findings that say the same thing are joined, the most serious first.</span></li>
+<li><b>Comment</b><span>One comment: what must be fixed, and what should be.</span></li>
+</ol>
+</article>
+
+<article class="pipe" id="exchange"><div class="txt"><h3>Simple Exchange</h3><p>An order-matching exchange API, built by a team of two for a course. I took deployment, and the tests that kill the server at each step of an order.</p><p class="tech">TypeScript, PostgreSQL, Docker, GitHub Actions</p>
+</div><div><b>On every pull request</b><ul class="runs"><li>Build the image</li><li>Start it against PostgreSQL 17</li><li>Apply the migrations</li><li>Run an API smoke test</li><li>Crash the server, check it recovers</li></ul></div></article>
+
+<article class="car" id="damage"><div class="txt"><h3>Vehicle damage classifier</h3><p>Sorts photos of cars into six damage classes. I found the bug that disconnected its output from its trained weights, then retrained it.</p><p>On held-out photos: 79.7% accuracy and 78.0% macro-F1.</p><p class="tech">Python, PyTorch, ResNet-50, Streamlit</p><p class="go"><a href="https://github.com/mmmuhammedcan/dl-project-car-damage-detection">Source code</a></p></div>
+<div class="shot"><img src="projects/project-damage-2.png" width="1487" height="991" alt="The Streamlit app: a photo of a damaged car with the predicted class Rear Crushed"></div></article>
+<p class="more" id="assistant">Also: a supplement-tracking API with FastAPI and Docker, and earlier machine learning work on <a href="https://github.com/mmmuhammedcan/ml-project-credit-risk-modelling">credit risk scoring</a> and <a href="https://github.com/mmmuhammedcan/ml-project-healthcare-premium-prediction">health insurance premium prediction</a>.</p>
+</div></section>
+
+<section class="band" id="experience"><div class="in">
+<h2>Experience</h2>
+<ol class="jobs">
+<li id="aselsan"><span>Nov 2026 to now</span><h3>ASELSAN<small>Engineer Candidate, part-time</small></h3></li>
+<li id="enocta"><span>Aug to Sep 2026</span><h3>Enocta<small>Backend Intern</small></h3><div><p>Built an AI code review for Azure DevOps that comments on the related lines and, after a new push, reads only the new commits.</p><p>Fixed a bug in the open-source SonarQube MCP server that made C# rules unreadable to AI agents. Moved a legacy ASP.NET admin page to .NET 8 and React.</p></div></li>
+<li id="obss"><span>Jul to Aug 2026</span><h3>OBSS<small>AI-Native Engineer Intern</small></h3><div><p>Built and reviewed backend features for an AI interview-practice platform, with a second model provider to fall back on.</p><p>Added a prompt-injection guard after text in a job description was shown to steer the model.</p></div></li>
+<li><span>Aug to Sep 2024</span><h3>AVE Bilişim<small>Intern</small></h3><p>Automated official reports with Python, Airflow and Superset. Manual reporting work went down by 90%.</p></li>
+<li><span>Jul 2024</span><h3>Ministry of Commerce<small>Intern</small></h3><p>Analysed more than 500 product-safety inspection records and cut data preparation time by 30%.</p></li>
+<li><span>Aug to Sep 2023</span><h3>Gamelab<small>Intern</small></h3><p>Object-oriented C++ for AI applications.</p></li>
+</ol>
+</div></section>
+
+<section class="band mist" id="about"><div class="in bio">
+<h2>Background</h2>
+<dl>
+<dt>Studies</dt><dd>METU Computer Engineering, 4th year, GPA 3.04. Transferred from Electrical and Electronics Engineering at METU in 2023.</dd>
+<dt>Works with</dt><dd>Python, TypeScript, SQL, FastAPI, NestJS, PostgreSQL, Docker, GitHub Actions, GitLab CI, Azure DevOps, PyTorch</dd>
+<dt>Certificates</dt><dd><a href="https://www.credly.com/badges/81aa9953-c2b5-4240-ab09-da508516c8a2/linked_in_profile">AWS Certified Cloud Practitioner</a>, and five Codebasics courses: <a href="https://codebasics.io/certificate/CB-69-390011">machine learning</a>, <a href="https://codebasics.io/certificate/CB-85-390011">deep learning</a>, <a href="https://codebasics.io/certificate/CB-63-390011">math and statistics</a>, <a href="https://codebasics.io/certificate/CB-48-390011">Python</a>, <a href="https://codebasics.io/certificate/CB-50-390011">SQL</a></dd>
+<dt>Competition</dt><dd>TEKNOFEST 2023 UAV competition with team HUTECH: avionics and mission planning, two successful test flights</dd>
+<dt>Languages</dt><dd>Turkish (native), English (fluent), German (basic)</dd>
+</dl>
+</div></section>
+</main>
+
+<section class="band dark end" id="contact"><div class="in">
+<h2>Contact</h2>
+<p><a class="mail" href="mailto:muhammedcan848483@gmail.com">muhammedcan848483@gmail.com</a></p>
+<footer><a href="https://www.linkedin.com/in/muhammed-can-ozdemir-3257711b7/">LinkedIn</a><a href="https://github.com/mmmuhammedcan">GitHub</a><a href="resume.pdf">Résumé (PDF)</a><span>Ankara, 2026</span></footer>
+</div></section>
+</body>
+</html>
